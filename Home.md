@@ -8,3 +8,16 @@ Welcome to the Operations (Tactical) Wiki for our Cognitive Warfare experiment o
 3. Provision and Configure Miro for [Command](https://miro.cmd.development.exchange), [Coalition](https://miro.coalition.development.exchange), [Ops](https://miro.ops.development.exchange)
 4. Provision same structure for [uthought](http://multiplex.studio/files/UTHOUGHT.pdf).multiplex.development.exchange
 5. Recruit, Onboard, Engage community
+
+## Meta-Integrated Tooling
+### LinkedIn Message Group
+[https://chat.ops.development.exchange](https://chat.ops.development.exchange)
+
+### Wiki
+[https://wiki.ops.development.exchange](http://wiki.ops.development.exchange)
+
+### Microsoft Teams Standing Meeting
+[https://meeting.teams.ops.development.exchange](http://meeting.teams.ops.development.exchange)
+
+### Miro Board
+[https://miro.ops.development.exchange](http://miro.ops.development.exchange)
