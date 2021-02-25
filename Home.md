@@ -14,10 +14,10 @@ Welcome to the Operations (Tactical) Wiki for our Cognitive Warfare experiment o
 [https://chat.ops.development.exchange](https://chat.ops.development.exchange)
 
 ### Wiki
-[https://wiki.ops.development.exchange](http://wiki.ops.development.exchange)
+[https://wiki.ops.development.exchange](https://wiki.ops.development.exchange)
 
 ### Microsoft Teams Standing Meeting
-[https://meeting.teams.ops.development.exchange](http://meeting.teams.ops.development.exchange)
+[https://meeting.teams.ops.development.exchange](https://meeting.teams.ops.development.exchange)
 
 ### Miro Board
-[https://miro.ops.development.exchange](http://miro.ops.development.exchange)
+[https://miro.ops.development.exchange](https://miro.ops.development.exchange)
